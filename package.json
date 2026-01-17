@@ -11,7 +11,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.48.2",
+    "@playwright/test": "^1.57.0",
     "browserstack-node-sdk": "^1.34.18",
     "dotenv": "^16.4.5"
   }
